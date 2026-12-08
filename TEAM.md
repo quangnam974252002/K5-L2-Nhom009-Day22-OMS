@@ -11,7 +11,7 @@
 
 | STT | Họ tên | MSSV | Vai trò và phần việc |
 |---:|---|---|---|
-| 1 | | | |
+| 1 | Đào Vũ Ngọc Anh | 2A202603071 | Thành viên A — Gán mới OMS (d22_wa01–d22_wa05) và Pose 17 (d22_wa01, d22_wa03, d22_wa04, d22_wa05) |
 | 2 | | | |
 | 3 | | | |
 | 4 | | | |
