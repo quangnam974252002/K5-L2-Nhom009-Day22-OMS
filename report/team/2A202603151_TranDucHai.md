@@ -18,3 +18,4 @@ Phụ trách gán nhãn OMS cho năm ảnh trống `w06`–`w10` và gán pose 1
 ## Bằng chứng
 - Ảnh OMS: `d22_wa06.jpg`–`d22_wa10.jpg`
 - Ảnh pose: `d22_wa08`, `d22_wa09`, `d22_wa13`, `d22_wa20`.
+- File liên quan: `TEAM.md`, `exports/before/oms.xml`, `exports/before/pose.xml`, `report/team/group_report.md`.
