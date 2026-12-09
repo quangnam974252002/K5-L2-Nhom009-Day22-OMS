@@ -22,7 +22,7 @@
 
 - OMS: `d22_wa08.jpg`, `d22_wa11.jpg`, `d22_wa13.jpg`, `d22_wa15.jpg`, `d22_wa17.jpg`.
 - Pose 17: `d22_wa08.jpg`, `d22_wa13.jpg`, `d22_wa20.jpg`.
-- **Tệp liên quan:** `exports/before/oms.xml`, `exports/before/pose.xml`, `qc/review_log.csv`, `report/team/group_report.md`, `TEAM.md`.
+- **Tệp liên quan:** `exports/before/oms.xml`, `exports/before/pose.xml`, `report/team/group_report.md`, `TEAM.md`.
 
 ## Phần việc Thành viên E — Reviewer
 
